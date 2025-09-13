@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Spotify Home Inline</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container flex bg-black">
+      <!-- Left Sidebar -->
+      <div class="left">
+        <!-- Home Section -->
+        <div class="home rounded bg-grey m-1 p-1">
+          <div class="logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg"
+              alt="Spotify Logo"
+            />
+          </div>
+          <ul>
+            <li><img src="home.svg" class="invert" alt="Home Icon" />Home</li>
+            <li>
+              <img src="search.svg" class="invert" alt="Search Icon" />Search
+            </li>
+          </ul>
+        </div>
+
+        <!-- Library Section -->
+        <div class="library bg-grey rounded m-1 p-1">
+          <div class="heading flex">
+            <img
+              class="invert"
+              src="https://cdn-icons-png.flaticon.com/512/727/727245.png"
+              alt="Playlist Icon"
+            />
+            <h3>Your Library</h3>
+            <h3 class="add">+</h3>
+          </div>
+          <!-- Create Playlist Message Box -->
+          <div class="playlist rounded p-1 m-1">
+            <p>Create your first playlist</p>
+            <p class="p2">It's easy, we'll help you.</p>
+            <div class="create-playlist flex justify-centre items-centre">
+              Create Playlist
+            </div>
+            <div class="songlist">
+              <ul></ul>
+            </div>
+          </div>
+
+          <div class="footer">
+            <a href="#">Legal</a>
+            <a href="#">Safety & Privacy</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookies</a>
+            <a href="#">About Ads</a>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content Area -->
+      <div class="right bg-grey">
+        <div class="header">
+          <div class="nav">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="#646464"
+              fill="none"
+            >
+              <path
+                d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18"
+                stroke="#646464"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="#686868"
+              fill="none"
+            >
+              <path
+                d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"
+                stroke="#686868"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </div>
+          <div class="buttons">
+            <button class="signup">Signup</button>
+            <button class="login">Login</button>
+          </div>
+        </div>
+        <div class="playlist">
+          <h1>Spotify Playlist</h1>
+          <div class="cardcontainer">
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="40"
+                  height="40"
+                >
+                  <circle cx="12" cy="12" r="12" fill="#1Fdf64" />
+                  <path d="M10 8 L16 12 L10 16 Z" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://i.scdn.co/image/ab67616d00001e0203628829456a6d3f476ce12e"
+                alt=""
+              />
+              <h3>Aavan Jaavan</h3>
+              <p>Hits to boost your mood</p>
+            </div>
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="40"
+                  height="40"
+                >
+                  <circle cx="12" cy="12" r="12" fill="#1Fdf64" />
+                  <path d="M10 8 L16 12 L10 16 Z" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://i.scdn.co/image/ab67616d00001e02eb0516ec1c97c3cc97f4cb61"
+                alt=""
+              />
+              <h3>Thodi Si Daaru</h3>
+              <p>Hits to boost your mood</p>
+            </div>
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="40"
+                  height="40"
+                >
+                  <circle cx="12" cy="12" r="12" fill="#1Fdf64" />
+                  <path d="M10 8 L16 12 L10 16 Z" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://i.scdn.co/image/ab67616d00001e02d5754cde395f5c46792186c7"
+                alt=""
+              />
+              <h3>Pardesiya</h3>
+              <p>Hits to boost your mood</p>
+            </div>
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="40"
+                  height="40"
+                >
+                  <circle cx="12" cy="12" r="12" fill="#1Fdf64" />
+                  <path d="M10 8 L16 12 L10 16 Z" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://i.scdn.co/image/ab67616d00001e028af9de3772593dceb71c7ece"
+                alt=""
+              />
+              <h3>Gabhru!</h3>
+              <p>Hits to boost your mood</p>
+            </div>
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="40"
+                  height="40"
+                >
+                  <circle cx="12" cy="12" r="12" fill="#1Fdf64" />
+                  <path d="M10 8 L16 12 L10 16 Z" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://i.scdn.co/image/ab67616d00001e0265ce8c712e4fb894bc88461b"
+                alt=""
+              />
+              <h3>Desi Kalakaar</h3>
+              <p>Hits to boost your mood</p>
+            </div>
+          </div>
+          <div class="playbar ">
+            <div class="seekbar">
+              <div class="circle"></div>
+            </div>
+            <div class="songinfo"></div>
+            <div class="playbutton flex justify-centre invert">
+              <img id="prev" class="invert" src="prev.svg" alt="Previous" />
+              <img id="playpause" class="invert" src="play.svg" alt="Play" />
+              <img id="next" class="invert" src="next.svg" alt="Next" />
+            </div>
+          
+            <div class="songtime"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <link rel="icon" type="image/png" href="music.svg" />
+
+    <script src="logic.js" defer></script>
+  </body>
+</html>
